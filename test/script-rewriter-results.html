@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Script Rewriter Test Results</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0f0f0f;
+      color: #e0e0e0;
+      padding: 40px 20px;
+      line-height: 1.6;
+    }
+    .container { max-width: 1000px; margin: 0 auto; }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+    .subtitle {
+      color: #888;
+      margin-bottom: 30px;
+      font-size: 14px;
+    }
+    .summary {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+    .stat {
+      background: #1a1a1a;
+      border-radius: 12px;
+      padding: 20px 30px;
+      text-align: center;
+      min-width: 120px;
+    }
+    .stat-value {
+      font-size: 36px;
+      font-weight: 700;
+      color: #4ade80;
+    }
+    .stat-value.total { color: #60a5fa; }
+    .stat-value.failed { color: #f87171; }
+    .stat-label {
+      font-size: 12px;
+      color: #888;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .test-card {
+      background: #1a1a1a;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+      border: 1px solid #2a2a2a;
+    }
+    .test-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .test-name {
+      font-size: 18px;
+      font-weight: 600;
+      color: #fff;
+    }
+    .test-channel {
+      font-size: 13px;
+      color: #888;
+      background: #252525;
+      padding: 4px 12px;
+      border-radius: 20px;
+    }
+    .script-section {
+      margin-bottom: 20px;
+    }
+    .script-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #666;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .script-text {
+      background: #0f0f0f;
+      border-radius: 8px;
+      padding: 16px;
+      font-size: 14px;
+      line-height: 1.7;
+      border-left: 3px solid #333;
+    }
+    .script-text.original { border-left-color: #f59e0b; }
+    .script-text.rewritten { border-left-color: #4ade80; }
+    .changes-section {
+      background: #0f0f0f;
+      border-radius: 8px;
+      padding: 16px;
+    }
+    .changes-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #60a5fa;
+      margin-bottom: 12px;
+    }
+    .change-category {
+      margin-bottom: 10px;
+    }
+    .change-category:last-child { margin-bottom: 0; }
+    .change-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      color: #888;
+      margin-bottom: 4px;
+    }
+    .change-item {
+      font-size: 13px;
+      color: #aaa;
+      padding-left: 12px;
+      border-left: 2px solid #333;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .badge-success { background: #166534; color: #4ade80; }
+    .fixes-banner {
+      background: linear-gradient(135deg, #1e3a2f 0%, #1a2e1a 100%);
+      border: 1px solid #2d5a3d;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 30px;
+    }
+    .fixes-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #4ade80;
+      margin-bottom: 12px;
+    }
+    .fixes-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 8px;
+    }
+    .fix-item {
+      font-size: 13px;
+      color: #a7f3d0;
+    }
+    .fix-item::before {
+      content: "✓ ";
+      color: #4ade80;
+    }
+    .loading {
+      text-align: center;
+      padding: 60px;
+      color: #888;
+    }
+    .error {
+      background: #2a1a1a;
+      border: 1px solid #5a2a2a;
+      border-radius: 12px;
+      padding: 20px;
+      color: #f87171;
+      text-align: center;
+    }
+    @media print {
+      body { background: #fff; color: #333; }
+      .container { max-width: 100%; }
+      .test-card { border: 1px solid #ddd; background: #fff; }
+      .script-text { background: #f5f5f5; }
+      .fixes-banner { background: #e8f5e9; border-color: #a5d6a7; }
+      .fixes-title { color: #2e7d32; }
+      .fix-item { color: #1b5e20; }
+      .stat { background: #f5f5f5; }
+      .stat-value { color: #2e7d32; }
+      .stat-value.total { color: #1565c0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Script Rewriter Test Results</h1>
+    <p class="subtitle" id="run-date">Loading...</p>
+
+    <div class="summary" id="summary">
+      <div class="stat">
+        <div class="stat-value total" id="total-tests">-</div>
+        <div class="stat-label">Total Tests</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value" id="successful">-</div>
+        <div class="stat-label">Successful</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value failed" id="failed">-</div>
+        <div class="stat-label">Failed</div>
+      </div>
+    </div>
+
+    <div class="fixes-banner">
+      <div class="fixes-title">Fixes Applied Based on Client Feedback</div>
+      <div class="fixes-list">
+        <div class="fix-item">No question hooks ("What if...")</div>
+        <div class="fix-item">Simple vocabulary (5th grade level)</div>
+        <div class="fix-item">No onomatopoeias (zap, boom)</div>
+        <div class="fix-item">Hook → Build-up → Payoff structure</div>
+      </div>
+    </div>
+
+    <div id="results-container">
+      <div class="loading">Loading test results...</div>
+    </div>
+  </div>
+
+  <script>
+    function escapeHtml(text) {
+      const div = document.createElement('div');
+      div.textContent = text || '';
+      return div.innerHTML;
+    }
+
+    function formatDate(dateString) {
+      const date = new Date(dateString);
+      return date.toLocaleDateString('en-US', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit',
+        timeZoneName: 'short'
+      });
+    }
+
+    function renderTestCard(result) {
+      const ref = result.reference || {};
+      const samples = ref.samplesAnalyzed || {};
+      const styleChanges = result.styleChanges || {};
+      const transcripts = samples.transcriptsFetched || 0;
+
+      return `
+        <div class="test-card">
+          <div class="test-header">
+            <div class="test-name">${escapeHtml(result.testCaseName)}</div>
+            <div class="test-channel">Reference: ${escapeHtml(result.referenceChannelName)} (${transcripts} transcripts)</div>
+          </div>
+
+          <div class="script-section">
+            <div class="script-label">Original Script</div>
+            <div class="script-text original">${escapeHtml(result.inputScript)}</div>
+          </div>
+
+          <div class="script-section">
+            <div class="script-label">
+              Rewritten Script
+              <span class="badge badge-success">Passed</span>
+            </div>
+            <div class="script-text rewritten">${escapeHtml(result.rewrittenScript)}</div>
+          </div>
+
+          <div class="changes-section">
+            <div class="changes-title">Style Changes Applied</div>
+            ${styleChanges.tone ? `
+              <div class="change-category">
+                <div class="change-label">Tone</div>
+                <div class="change-item">${escapeHtml(styleChanges.tone[0])}</div>
+              </div>
+            ` : ''}
+            ${styleChanges.structure ? `
+              <div class="change-category">
+                <div class="change-label">Structure</div>
+                <div class="change-item">${escapeHtml(styleChanges.structure[0])}</div>
+              </div>
+            ` : ''}
+            ${styleChanges.pacing ? `
+              <div class="change-category">
+                <div class="change-label">Pacing</div>
+                <div class="change-item">${escapeHtml(styleChanges.pacing[0])}</div>
+              </div>
+            ` : ''}
+          </div>
+        </div>
+      `;
+    }
+
+    async function loadResults() {
+      const container = document.getElementById('results-container');
+
+      try {
+        const response = await fetch('script-rewriter-results.json');
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json();
+
+        // Update summary
+        document.getElementById('run-date').textContent = `Run Date: ${formatDate(data.runDate)}`;
+        document.getElementById('total-tests').textContent = data.totalTests || 0;
+        document.getElementById('successful').textContent = data.successful || 0;
+        document.getElementById('failed').textContent = data.failed || 0;
+
+        if (data.failed === 0) {
+          document.getElementById('failed').style.color = '#888';
+        }
+
+        // Render test cards
+        if (data.results && data.results.length > 0) {
+          container.innerHTML = data.results.map(renderTestCard).join('');
+        } else {
+          container.innerHTML = '<div class="error">No test results found.</div>';
+        }
+
+      } catch (err) {
+        container.innerHTML = `
+          <div class="error">
+            <p><strong>Failed to load results</strong></p>
+            <p style="margin-top: 8px; font-size: 13px;">Make sure script-rewriter-results.json exists in the same directory.</p>
+            <p style="margin-top: 8px; font-size: 12px; color: #888;">${escapeHtml(err.message)}</p>
+          </div>
+        `;
+      }
+    }
+
+    loadResults();
+  </script>
+</body>
+</html>

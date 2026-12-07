@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription Confirmed</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body style="margin:0; padding:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; background-color:#f5f5f5;">
+    <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f5f5f5;">
+        <tr>
+            <td align="center">
+                <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px; width:100%; background-color:#ffffff;">
+                    <!-- Header -->
+                    <tr>
+                        <td align="center" style="background:linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding:50px 20px;">
+                            <h1 style="color:#ffffff; margin:0; font-size:32px; font-weight:700;">Welcome to {{planName}}!</h1>
+                            <p style="color:rgba(255,255,255,0.9); margin:10px 0 0 0; font-size:16px;">Your subscription is now active</p>
+                        </td>
+                    </tr>
+
+                    <!-- Content -->
+                    <tr>
+                        <td style="padding:40px 30px;">
+                            <div style="font-size:24px; color:#333333; margin-bottom:20px; font-weight:600;">Hello {{userName}},</div>
+
+                            <div style="font-size:16px; color:#666666; line-height:1.8; margin-bottom:25px;">
+                                Thank you for subscribing to {{planName}}! Your subscription has been successfully activated and you now have access to all premium features.
+                            </div>
+
+                            <!-- Subscription Details -->
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f8f9fa; border-left:4px solid #667eea; border-radius:4px; margin:30px 0;">
+                                <tr>
+                                    <td style="padding:20px;">
+                                        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#666666; font-weight:500;">Plan</td>
+                                                <td align="right" style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#333333; font-weight:600;">{{planName}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#666666; font-weight:500;">Billing Interval</td>
+                                                <td align="right" style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#333333; font-weight:600;">{{billingInterval}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#666666; font-weight:500;">Amount</td>
+                                                <td align="right" style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#333333; font-weight:600;">{{amount}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#666666; font-weight:500;">Next Billing Date</td>
+                                                <td align="right" style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#333333; font-weight:600;">{{nextBillingDate}}</td>
+                                            </tr>
+                                            {{#if paymentMethod}}
+                                            <tr>
+                                                <td style="padding:10px 0; color:#666666; font-weight:500;">Payment Method</td>
+                                                <td align="right" style="padding:10px 0; color:#333333; font-weight:600;">{{paymentMethod}}</td>
+                                            </tr>
+                                            {{/if}}
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- CTA Button -->
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td align="center" style="padding:20px 0;">
+                                        <a href="{{dashboardUrl}}" style="display:inline-block; background:linear-gradient(135deg, #667eea 0%, #764ba2 100%); color:#ffffff; text-decoration:none; padding:15px 40px; border-radius:6px; font-weight:600; font-size:16px;">Go to Dashboard</a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Features -->
+                            <div style="margin:30px 0;">
+                                <div style="font-size:16px; color:#666666; margin-bottom:15px; font-weight:600;">What's included in your plan:</div>
+
+                                <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                    {{#each features}}
+                                    <tr>
+                                        <td width="32" valign="top" style="font-size:20px; color:#667eea; padding-right:12px; padding-bottom:15px;">✓</td>
+                                        <td valign="top" style="color:#666666; font-size:15px; line-height:1.6; padding-bottom:15px;">{{this}}</td>
+                                    </tr>
+                                    {{/each}}
+                                </table>
+                            </div>
+
+                            <div style="font-size:16px; color:#666666; line-height:1.8;">
+                                If you have any questions about your subscription, please don't hesitate to <a href="{{supportUrl}}" style="color:#667eea; text-decoration:none;">contact our support team</a>.
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Footer -->
+                    <tr>
+                        <td align="center" style="background-color:#f8f9fa; padding:30px; border-top:1px solid #e9ecef;">
+                            <p style="color:#999999; font-size:14px; margin:5px 0;">You can manage your subscription anytime from your account settings.</p>
+                            <p style="color:#999999; font-size:14px; margin:5px 0;">&copy; 2026 vids.so. All rights reserved.</p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

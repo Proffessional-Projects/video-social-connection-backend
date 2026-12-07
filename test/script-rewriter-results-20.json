@@ -1,0 +1,152 @@
+{
+  "runDate": "2026-01-28T11:50:29.399Z",
+  "totalTests": 4,
+  "successful": 4,
+  "failed": 0,
+  "results": [
+    {
+      "testCaseId": "test-case-1",
+      "testCaseName": "Electric Hammer Challenge",
+      "inputScript": "This hammer tests if you're brave but it's secretly dangerous! In this challenge, all you have to do is hold on to this hammer for 5 seconds to win a prize! But although it seems like an easy task, people freak out when they touch it. Because the hammer secretly sends a huge wave of safe electricity through your body, paralyzing you for about 2 seconds!…",
+      "referenceChannelUrl": "https://youtube.com/@fitfixx",
+      "referenceChannelName": "FitFixx",
+      "rewrittenScript": "This is the hammer of truth, testing your guts, yet hiding a shocking secret! Imagine this scenario, your challenge - should you choose to accept it- is to grip this innocent-looking hammer for a mere 5 seconds, and voila, you're a winner! But when they grasp it, people's reactions are priceless. And although it seems like a walk in the park, this guy, a casual onlooker, freaked out! All because this seemingly harmless hammer sends a tidal wave of safe electricity coursing through your body, freezing you in your tracks for a tantalizing 2 seconds! Could you handle the hammer of truth?",
+      "styleChanges": {
+        "tone": [
+          "Changed the tone from formal and straightforward to casual and engaging, because the reference channel uses humor and storytelling elements"
+        ],
+        "structure": [
+          "Introduced the hammer as a character and built up the story around it, because the reference channel often begins with a unique situation or person and then reveals an unexpected event"
+        ],
+        "pacing": [
+          "Used shorter sentences and faster pacing to create tension and excitement,  as the reference channel maintains a fast to medium pace and gets straight to the point"
+        ]
+      },
+      "reference": {
+        "channel": {
+          "name": "FitFix ",
+          "description": "I talk about fitness, sports and people! \n\nFor question and inquiries contact  fitfixxtt@yahoo.com\n\n\n",
+          "subscriberCount": null,
+          "videoCount": null
+        },
+        "samplesAnalyzed": {
+          "totalVideosFound": 20,
+          "videosUsedForStyle": 20,
+          "transcriptsFetched": 19,
+          "transcriptsFailed": 1
+        }
+      },
+      "error": null,
+      "timestamp": "2026-01-28T11:46:46.586Z",
+      "issues": []
+    },
+    {
+      "testCaseId": "test-case-2",
+      "testCaseName": "Wedding Rooftop Story",
+      "inputScript": "These girls saw a wedding taking place on the roof of a hotel right next to them. So they wrote congratulations on a huge sign. But everyone at the wedding saw it and started to scream and wave at them. With the groom even telling them his phone number only using his fingers. They wrote it down and texted him, and he instantly invited them to the wedding. So they put on their dresses and went to congratulate the couple! And they became best friends!",
+      "referenceChannelUrl": "https://youtube.com/@swoledogee",
+      "referenceChannelName": "Swole Doge",
+      "rewrittenScript": "What if I told you a group of girls, gazing curiously at a romantic rooftop wedding unfolding next to them, managed to crash it without even stepping foot at the venue? You see, they decided to craft a larger-than-life 'congratulations' sign, simply hoping to bring a smile to the couple's faces. But just when they thought they'd offer their well-wishes and move on, something unexpected happened. Every wedding guest spotted their sign and started to frantically wave and cheer, the excitement reaching fever pitch. And the groom? He did the unthinkable! He beamed his phone number at them, using only his fingers as his secret code. Quick to catch on, they texted him, expecting nothing more than a 'Thank you'. But when they received an invitation to the wedding, they were gobsmacked! Swiftly dressing up, they made their way to the festivities and not only got to congratulate the couple in person but also struck an amazing friendship!",
+      "styleChanges": {
+        "tone": [
+          "Changed the narrative tone from a neutral, third-person narration to a more conversational and dramatic one, mimicking the reference channel's style of engaging storytelling."
+        ],
+        "structure": [
+          "Reorganized the script to follow the reference channel's structure of introducing a surprising situation, building up context and tension, and revealing an unexpected outcome."
+        ],
+        "pacing": [
+          "Increased the pacing by introducing rapid transitions and constant flow of unexpected twists to match the style of the reference channel."
+        ]
+      },
+      "reference": {
+        "channel": {
+          "name": "SwoleDoge",
+          "description": "I make Youtube Shorts about fitness, sports, and people!\n\nFor Business Inquires Or Video Removal Requests, Please Contact - swoleedoge@gmail.com\n\n",
+          "subscriberCount": null,
+          "videoCount": null
+        },
+        "samplesAnalyzed": {
+          "totalVideosFound": 19,
+          "videosUsedForStyle": 19,
+          "transcriptsFetched": 19,
+          "transcriptsFailed": 0
+        }
+      },
+      "error": null,
+      "timestamp": "2026-01-28T11:47:50.117Z",
+      "issues": []
+    },
+    {
+      "testCaseId": "test-case-3",
+      "testCaseName": "Electric Hammer (Short Version)",
+      "inputScript": "This hammer looks harmless, but it's actually a test of bravery. All you have to do is hold it for 5 seconds to win a prize. It sounds easy, but the second you grab it, a powerful electric wave runs through your body, shocking you for about 2 seconds. But would you try this?",
+      "referenceChannelUrl": "https://youtube.com/@fitblips",
+      "referenceChannelName": "FitBlips",
+      "rewrittenScript": "This hammer may appear as innocuous as they come, but when you see why, it's completely worth a second look. This game tests if you're brave, but it's secretly dangerous. Would you dare to hold this hammer for just 5 seconds to win a prize? Sounds simple, right? But the moment you grab it, a potent electric wave courses through your body, zapping you for about 2 seconds flat! So, are you bold enough to try this?",
+      "styleChanges": {
+        "tone": [
+          "Increased the intensity and used more engaging vocabulary to simulate the exciting, conversational tone from the reference channel"
+        ],
+        "structure": [
+          "Started with a hook and added suspense to mirror the structure of building suspense and then revealing the payoff observed in the reference channel"
+        ],
+        "pacing": [
+          "Introduced quicker transitions and more information in shorter sentences to match the fast pacing of the reference channel"
+        ]
+      },
+      "reference": {
+        "channel": {
+          "name": "FitBlips",
+          "description": "I make short form content about fitness, sports, and people! \n\n\nFor business inquiries/video inquiries please contact me at: businessmonkey248@gmail.com\n\n",
+          "subscriberCount": null,
+          "videoCount": null
+        },
+        "samplesAnalyzed": {
+          "totalVideosFound": 20,
+          "videosUsedForStyle": 20,
+          "transcriptsFetched": 20,
+          "transcriptsFailed": 0
+        }
+      },
+      "error": null,
+      "timestamp": "2026-01-28T11:48:51.553Z",
+      "issues": []
+    },
+    {
+      "testCaseId": "test-case-4",
+      "testCaseName": "German Beer Boot Challenge",
+      "inputScript": "In Germany they have a strange tradition thats secretly dangerous! When this woman went to a bar, they forced her to take off her shoe in exchange for one huge glass of beer. But the catch is that if she can't finish this entire drink in under 5 minutes, they keep her shoe forever. And if she beat the clock, not only would she get her shoe back, but she wouldn't have to pay! but the reason this challenge is so dangerous is because this boot holds over 100 ounces of fluid. And by the end, most people can't stand up!",
+      "referenceChannelUrl": "https://youtube.com/@luckystoriess",
+      "referenceChannelName": "Lucky Stories",
+      "rewrittenScript": "What would happen if you were thrust into a peculiar tradition that held a secret danger? This occurred to a woman in Germany, at a local bar. She was commanded to part with her footwear in exchange for an enormous tankard teeming with beer. The catch? Finish the hefty drink within a strict five minutes or lose her shoe forever! But after some time, if she could conquer the clock, not only would her shoe be returned, she wouldn't have to pay a dime! This thing became such a huge problem. Why? That's because this 'beer boot' holds a staggering 100 ounces of liquid! And by the end of it, standing upright is a monumental challenge for most participants!",
+      "styleChanges": {
+        "tone": [
+          "Increased the drama and sensationalism, because the reference channel uses a tone that's curious, immediate, and intriguing"
+        ],
+        "structure": [
+          "Began the script with a provocative question to hook the audience, followed by a suspenseful build-up to a dramatic revelation, because the reference channel usually starts with a provocative question or statement"
+        ],
+        "pacing": [
+          "Maintained a fast pace with short, punchy sentences to keep up the engagement and curiosity of viewers, because this aligns with the steady rhythm of the reference channel"
+        ]
+      },
+      "reference": {
+        "channel": {
+          "name": "Lucky Stories",
+          "description": "Hey\n",
+          "subscriberCount": null,
+          "videoCount": null
+        },
+        "samplesAnalyzed": {
+          "totalVideosFound": 20,
+          "videosUsedForStyle": 20,
+          "transcriptsFetched": 20,
+          "transcriptsFailed": 0
+        }
+      },
+      "error": null,
+      "timestamp": "2026-01-28T11:49:41.302Z",
+      "issues": []
+    }
+  ]
+}

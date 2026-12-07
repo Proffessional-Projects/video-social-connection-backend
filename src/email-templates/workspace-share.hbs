@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workspace Invitation</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body style="margin:0; padding:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; background-color:#f5f5f5;">
+    <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f5f5f5;">
+        <tr>
+            <td align="center">
+                <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px; width:100%; background-color:#ffffff;">
+                    <!-- Header -->
+                    <tr>
+                        <td align="center" style="background:linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding:40px 20px;">
+                            <div style="font-size:48px; margin-bottom:10px;">👥</div>
+                            <h1 style="color:#ffffff; margin:0; font-size:28px; font-weight:600;">Workspace Invitation</h1>
+                        </td>
+                    </tr>
+
+                    <!-- Content -->
+                    <tr>
+                        <td style="padding:40px 30px;">
+                            <!-- Invitation Card -->
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:linear-gradient(135deg, rgba(102,126,234,0.08) 0%, rgba(118,75,162,0.08) 100%); border:2px solid #667eea; border-radius:8px; margin:25px 0;">
+                                <tr>
+                                    <td align="center" style="padding:25px;">
+                                        <div style="font-size:14px; color:#666666; margin-bottom:10px;">You've been invited by</div>
+                                        <div style="font-size:24px; color:#333333; font-weight:700; margin-bottom:5px;">{{ownerName}}</div>
+                                        <div style="font-size:16px; color:#666666; margin-bottom:10px;">to join the workspace</div>
+                                        <div style="font-size:20px; color:#667eea; font-weight:600; margin-top:10px;">{{workspaceName}}</div>
+                                        <div style="margin:10px 0;"><span style="display:inline-block; background-color:#667eea; color:#ffffff; padding:6px 15px; border-radius:20px; font-size:14px; font-weight:600;">{{role}}</span></div>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <div style="font-size:16px; color:#666666; line-height:1.6; margin-bottom:25px;">
+                                Hello {{userName}},
+                            </div>
+
+                            <div style="font-size:16px; color:#666666; line-height:1.6; margin-bottom:25px;">
+                                You've been invited to collaborate on the <strong>{{workspaceName}}</strong> workspace. By accepting this invitation, you'll gain access to shared resources and be able to work together with the team.
+                            </div>
+
+                            <!-- CTA Button -->
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td align="center" style="padding:20px 0;">
+                                        <a href="{{invitationUrl}}" style="display:inline-block; background:linear-gradient(135deg, #667eea 0%, #764ba2 100%); color:#ffffff; text-decoration:none; padding:16px 40px; border-radius:6px; font-weight:600; font-size:16px;">Accept Invitation</a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Permissions Box -->
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f8f9fa; border-radius:6px; margin:25px 0;">
+                                <tr>
+                                    <td style="padding:20px;">
+                                        <div style="font-size:16px; color:#333333; font-weight:600; margin-bottom:15px;">Your Access Level:</div>
+
+                                        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td width="28" valign="middle" style="font-size:18px; padding-right:10px; padding-bottom:10px;">✓</td>
+                                                <td valign="middle" style="font-size:14px; color:#666666; padding-bottom:10px;">View and access workspace content</td>
+                                            </tr>
+                                            <tr>
+                                                <td width="28" valign="middle" style="font-size:18px; padding-right:10px; padding-bottom:10px;">✓</td>
+                                                <td valign="middle" style="font-size:14px; color:#666666; padding-bottom:10px;">Collaborate with team members</td>
+                                            </tr>
+                                            <tr>
+                                                <td width="28" valign="middle" style="font-size:18px; padding-right:10px;">✓</td>
+                                                <td valign="middle" style="font-size:14px; color:#666666;">{{rolePermission}}</td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <div style="font-size:16px; color:#666666; line-height:1.6;">
+                                If you don't want to accept this invitation, you can simply ignore this email.
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Footer -->
+                    <tr>
+                        <td align="center" style="background-color:#f8f9fa; padding:30px; border-top:1px solid #e9ecef;">
+                            <p style="color:#999999; font-size:14px; margin:5px 0;">This invitation was sent to {{email}}</p>
+                            <p style="color:#999999; font-size:14px; margin:5px 0;">&copy; 2026 vids.so. All rights reserved.</p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

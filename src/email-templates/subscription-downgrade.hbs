@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription Downgraded</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body style="margin:0; padding:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; background-color:#f5f5f5;">
+    <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f5f5f5;">
+        <tr>
+            <td align="center">
+                <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px; width:100%; background-color:#ffffff;">
+                    <!-- Header -->
+                    <tr>
+                        <td align="center" style="background:linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding:50px 20px;">
+                            <h1 style="color:#ffffff; margin:0; font-size:32px; font-weight:700;">Subscription Updated</h1>
+                            <p style="color:rgba(255,255,255,0.9); margin:10px 0 0 0; font-size:16px;">Your plan change has been confirmed</p>
+                        </td>
+                    </tr>
+
+                    <!-- Content -->
+                    <tr>
+                        <td style="padding:40px 30px;">
+                            <div style="font-size:24px; color:#333333; margin-bottom:20px; font-weight:600;">Hello {{userName}},</div>
+
+                            <div style="font-size:16px; color:#666666; line-height:1.8; margin-bottom:25px;">
+                                Your subscription has been updated to {{newPlanName}}. This change will take effect at the end of your current billing period.
+                            </div>
+
+                            <!-- Info Box -->
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#eff6ff; border:2px solid #3b82f6; border-radius:8px; margin:30px 0;">
+                                <tr>
+                                    <td style="padding:20px;">
+                                        <div style="font-size:16px; font-weight:600; color:#1e40af; margin-bottom:10px;">What happens next?</div>
+                                        <div style="font-size:15px; color:#1e3a8a; line-height:1.6;">
+                                            You'll continue to enjoy all {{oldPlanName}} features until {{effectiveDate}}. After that date, your subscription will transition to {{newPlanName}}.
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Subscription Details -->
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f8f9fa; border-left:4px solid #667eea; border-radius:4px; margin:30px 0;">
+                                <tr>
+                                    <td style="padding:20px;">
+                                        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#666666; font-weight:500;">Current Plan</td>
+                                                <td align="right" style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#333333; font-weight:600;">{{oldPlanName}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#666666; font-weight:500;">New Plan</td>
+                                                <td align="right" style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#333333; font-weight:600;">{{newPlanName}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#666666; font-weight:500;">Effective Date</td>
+                                                <td align="right" style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#333333; font-weight:600;">{{effectiveDate}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#666666; font-weight:500;">New Amount</td>
+                                                <td align="right" style="padding:10px 0; border-bottom:1px solid #e9ecef; color:#333333; font-weight:600;">{{newAmount}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding:10px 0; color:#666666; font-weight:500;">Billing Interval</td>
+                                                <td align="right" style="padding:10px 0; color:#333333; font-weight:600;">{{billingInterval}}</td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <div style="font-size:16px; color:#666666; line-height:1.8; margin-bottom:25px;">
+                                You can change your mind at any time before {{effectiveDate}}. Just visit your account settings to update your subscription.
+                            </div>
+
+                            <!-- CTA Button -->
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td align="center" style="padding:20px 0;">
+                                        <a href="{{subscriptionUrl}}" style="display:inline-block; background:linear-gradient(135deg, #667eea 0%, #764ba2 100%); color:#ffffff; text-decoration:none; padding:15px 40px; border-radius:6px; font-weight:600; font-size:16px;">Manage Subscription</a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <div style="font-size:16px; color:#666666; line-height:1.8;">
+                                If you have any questions or need help, please <a href="{{supportUrl}}" style="color:#667eea; text-decoration:none;">contact our support team</a>. We're here to help!
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Footer -->
+                    <tr>
+                        <td align="center" style="background-color:#f8f9fa; padding:30px; border-top:1px solid #e9ecef;">
+                            <p style="color:#999999; font-size:14px; margin:5px 0;">You can upgrade or manage your subscription anytime from your account settings.</p>
+                            <p style="color:#999999; font-size:14px; margin:5px 0;">&copy; 2026 vids.so. All rights reserved.</p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

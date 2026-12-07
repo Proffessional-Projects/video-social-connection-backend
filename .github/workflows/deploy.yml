@@ -1,0 +1,30 @@
+# name: Deploy to EC2
+
+# on:
+#   push:
+#     branches:
+#       - main
+
+# jobs:
+#   deploy:
+#     runs-on: ubuntu-latest
+
+#     steps:
+#       - name: Checkout Code
+#         uses: actions/checkout@v3
+
+#       - name: Deploy to EC2 and Restart PM2
+#         uses: appleboy/ssh-action@v0.1.8
+#         with:
+#           host: ${{ secrets.HOST }}
+#           username: ${{ secrets.USER }}
+#           key: ${{ secrets.SSH_KEY }}
+#           script: |
+#             set -e
+#             cd /home/ubuntu/Backend
+#             git pull origin main
+#             yarn
+#             yarn run build
+#             # Restart or start the app using PM2
+#             pm2 restart backend || pm2 start "yarn start:prod" --name backend
+#             pm2 save

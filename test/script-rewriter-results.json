@@ -1,0 +1,152 @@
+{
+  "runDate": "2026-01-29T13:05:45.247Z",
+  "totalTests": 4,
+  "successful": 4,
+  "failed": 0,
+  "results": [
+    {
+      "testCaseId": "test-case-1",
+      "testCaseName": "Electric Hammer Challenge",
+      "inputScript": "This hammer tests if you're brave but it's secretly dangerous! In this challenge, all you have to do is hold on to this hammer for 5 seconds to win a prize! But although it seems like an easy task, people freak out when they touch it. Because the hammer secretly sends a huge wave of safe electricity through your body, paralyzing you for about 2 seconds!…",
+      "referenceChannelUrl": "https://youtube.com/@fitfixx",
+      "referenceChannelName": "FitFixx",
+      "rewrittenScript": "This hammer looks simple, but it's got a shocking secret! The game is easy - just hold this hammer for five seconds, and you win a prize. Sounds simple, right? But here's the twist - people freak out when they touch it. Why, you ask? Well, this sneaky hammer sends a big wave of safe electricity through your body, stopping you for about two seconds! Now that's a shocking surprise, isn't it?",
+      "styleChanges": {
+        "tone": [
+          "Changed the tone to be more casual and engaging, to match the style profile."
+        ],
+        "structure": [
+          "Maintained the original structure (hook, build-up, payoff) to keep the story flow"
+        ],
+        "pacing": [
+          "Adjusted the pacing to be medium-fast, to keep the viewer engaged and interested."
+        ]
+      },
+      "reference": {
+        "channel": {
+          "name": "FitFix ",
+          "description": "I talk about fitness, sports and people! \n\nFor question and inquiries contact  fitfixxtt@yahoo.com\n\n\n",
+          "subscriberCount": null,
+          "videoCount": null
+        },
+        "samplesAnalyzed": {
+          "totalVideosFound": 20,
+          "videosUsedForStyle": 20,
+          "transcriptsFetched": 19,
+          "transcriptsFailed": 1
+        }
+      },
+      "error": null,
+      "timestamp": "2026-01-29T13:02:13.011Z",
+      "issues": []
+    },
+    {
+      "testCaseId": "test-case-2",
+      "testCaseName": "Wedding Rooftop Story",
+      "inputScript": "These girls saw a wedding taking place on the roof of a hotel right next to them. So they wrote congratulations on a huge sign. But everyone at the wedding saw it and started to scream and wave at them. With the groom even telling them his phone number only using his fingers. They wrote it down and texted him, and he instantly invited them to the wedding. So they put on their dresses and went to congratulate the couple! And they became best friends!",
+      "referenceChannelUrl": "https://youtube.com/@swoledogee",
+      "referenceChannelName": "Swole Doge",
+      "rewrittenScript": "This is a tale of some girls, a wedding, and a big, bold sign. These girls spot a wedding happening right next to them on a hotel roof. They get a fun idea to make a big sign saying 'congrats'. But then, something crazy happens. The whole wedding party sees the sign and starts waving and yelling. Even the groom joins in, giving out his phone number with his fingers. The girls jot it down and shoot him a text. Next thing you know, they get an invite to the wedding! They throw on their party dresses and head over. And just like that, they're all best friends!",
+      "styleChanges": {
+        "tone": [
+          "Changed the tone to be more casual and energetic, to match the style profile"
+        ],
+        "structure": [
+          "Adjusted the structure to start with a hook, build up the story, and end with a payoff"
+        ],
+        "pacing": [
+          "Used shorter sentences and switched between different parts of the story quickly to maintain a fast pace"
+        ]
+      },
+      "reference": {
+        "channel": {
+          "name": "SwoleDoge",
+          "description": "I make Youtube Shorts about fitness, sports, and people!\n\nFor Business Inquires Or Video Removal Requests, Please Contact - swoleedoge@gmail.com\n\n",
+          "subscriberCount": null,
+          "videoCount": null
+        },
+        "samplesAnalyzed": {
+          "totalVideosFound": 19,
+          "videosUsedForStyle": 19,
+          "transcriptsFetched": 19,
+          "transcriptsFailed": 0
+        }
+      },
+      "error": null,
+      "timestamp": "2026-01-29T13:03:02.692Z",
+      "issues": []
+    },
+    {
+      "testCaseId": "test-case-3",
+      "testCaseName": "Electric Hammer (Short Version)",
+      "inputScript": "This hammer looks harmless, but it's actually a test of bravery. All you have to do is hold it for 5 seconds to win a prize. It sounds easy, but the second you grab it, a powerful electric wave runs through your body, shocking you for about 2 seconds. But would you try this?",
+      "referenceChannelUrl": "https://youtube.com/@fitblips",
+      "referenceChannelName": "FitBlips",
+      "rewrittenScript": "This hammer may seem like it's just a tool. But once you hold it, it's a real test of bravery. Picture yourself gripping it for 5 seconds, hoping to win a prize. Sounds simple, right? But when you finally grab it, a strong wave of electricity moves through your body, giving you a jolt for about 2 seconds. And by the end, most people can't even hold on. But people are saying they'd still give it a shot. Would you?",
+      "styleChanges": {
+        "tone": [
+          "Changed from direct to suspenseful, because the style profile requires an energetic and suspenseful tone"
+        ],
+        "structure": [
+          "Kept the hook, build-up, payoff structure, because it is required"
+        ],
+        "pacing": [
+          "Increased the pace to create suspense and maintain energy, because the style profile requires fast pacing"
+        ]
+      },
+      "reference": {
+        "channel": {
+          "name": "FitBlips",
+          "description": "I make short form content about fitness, sports, and people! \n\n\nFor business inquiries/video inquiries please contact me at: businessmonkey248@gmail.com\n\n",
+          "subscriberCount": null,
+          "videoCount": null
+        },
+        "samplesAnalyzed": {
+          "totalVideosFound": 20,
+          "videosUsedForStyle": 20,
+          "transcriptsFetched": 20,
+          "transcriptsFailed": 0
+        }
+      },
+      "error": null,
+      "timestamp": "2026-01-29T13:03:46.419Z",
+      "issues": []
+    },
+    {
+      "testCaseId": "test-case-4",
+      "testCaseName": "German Beer Boot Challenge",
+      "inputScript": "In Germany they have a strange tradition thats secretly dangerous! When this woman went to a bar, they forced her to take off her shoe in exchange for one huge glass of beer. But the catch is that if she can't finish this entire drink in under 5 minutes, they keep her shoe forever. And if she beat the clock, not only would she get her shoe back, but she wouldn't have to pay! but the reason this challenge is so dangerous is because this boot holds over 100 ounces of fluid. And by the end, most people can't stand up!",
+      "referenceChannelUrl": "https://youtube.com/@luckystoriess",
+      "referenceChannelName": "Lucky Stories",
+      "rewrittenScript": "In Germany, a weird and risky tradition is alive and well. Picture a woman walking into a bar, where she's asked to give up her shoe for a large glass of beer. The twist? She has just five minutes to finish her drink. If she fails, her shoe is gone for good. But if she wins, she gets her shoe back and doesn't have to pay a dime! The danger lies in the size of the drink. This boot-shaped glass holds over 100 ounces of beer. And after downing it, most people can barely stand!",
+      "styleChanges": {
+        "tone": [
+          "Made the tone more engaging and exciting by adding dramatic elements and emphasizing the risk and danger involved in the tradition"
+        ],
+        "structure": [
+          "Used a bold declarative statement to start the script as per the rules, followed by build-up and payoff"
+        ],
+        "pacing": [
+          "Maintained a fast pace with quick transitions between points to hold viewer attention"
+        ]
+      },
+      "reference": {
+        "channel": {
+          "name": "Lucky Stories",
+          "description": "Hey\n",
+          "subscriberCount": null,
+          "videoCount": null
+        },
+        "samplesAnalyzed": {
+          "totalVideosFound": 20,
+          "videosUsedForStyle": 20,
+          "transcriptsFetched": 20,
+          "transcriptsFailed": 0
+        }
+      },
+      "error": null,
+      "timestamp": "2026-01-29T13:04:39.666Z",
+      "issues": []
+    }
+  ]
+}

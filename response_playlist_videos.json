@@ -1,0 +1,1031 @@
+{
+  "kind": "youtube#playlistItemListResponse",
+  "etag": "Wdv_36HHaIa6GlimK16DM4Y_Hag",
+  "nextPageToken": "EAAaHlBUOkNCUWlFRUpCTXpNNVFUVTFOVGhGTnpNMVJqTQ",
+  "items": [
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "8UL8VU8bPGgL_H3BH97-QNk882E",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLndNd243X1dzY2Iw",
+      "snippet": {
+        "publishedAt": "2025-12-30T17:04:24Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "Yes, You Will Die. But What Happens Next Is Worse.",
+        "description": "Get a free 7-day trial of Imprint and 25% off an annual membership using this link: https://imprintapp.com/Pursuit-of-Wonder or scan the QR code. Thank you to Imprint for sponsoring this video.\n\nIn this video, we explore the remarkable life and philosophy of Blaise Pascal. Beginning his life as a prodigy in math and science and then transitioning into an obsession with religion and philosophy, Pascal's life and work are both astounding and historically material. His acclaimed book, Pensées, and his famous wager, Pascal's wager, are rife with opportunity for thought and reflection.\n\nPre-order my new book, 'The Terrible Paradox of Self-Awareness,\" here: https://www.amazon.com/Terrible-Paradox-Self-Awareness-Awareness-Beginning/dp/B0FCDCCNJR/ref=tmm_pap_swatch_0\n\nCheck out more Pursuit of Wonder books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C?ref=ap_rdr&store_ref=ap_rdr&isDramIntegrated=true&shoppingPortalEnabled=true\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to the Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nDiana Yun\nLong Hoang\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nAlan Stein\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wMwn7_Wscb0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wMwn7_Wscb0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wMwn7_Wscb0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wMwn7_Wscb0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wMwn7_Wscb0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "wMwn7_Wscb0"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "wMwn7_Wscb0",
+        "videoPublishedAt": "2025-12-30T17:04:24Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "B6h5kSfQClEiCb42MhCq4p_wm9Q",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLlRtZWdfeWVsaGg0",
+      "snippet": {
+        "publishedAt": "2025-12-16T17:04:15Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "You’re Too Self-Aware to Be Happy",
+        "description": "Pre-order my new book, The Terrible Paradox of Self-Awareness:\nAmazon: https://www.amazon.com/gp/product/B0FCDCCNJR?&_encoding=UTF8&tag=andrewsmcmeelpublishing-20\nOther retailers (listed under Paperback and eBook): https://publishing.andrewsmcmeel.com/book/the-terrible-paradox-of-self-awareness/\n\nIn this video, we explore the uncanny—often exhausting—nature of having a body and being perceived. What does it mean to know we are in some physical casing, always an object in the world being perceived and judged? How does this change who we are inside? Are we sometimes nothing more than what we think others think of us?\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to our Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nAlan Stein\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Tmeg_yelhh4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Tmeg_yelhh4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Tmeg_yelhh4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Tmeg_yelhh4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Tmeg_yelhh4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 1,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Tmeg_yelhh4"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "Tmeg_yelhh4",
+        "videoPublishedAt": "2025-12-16T17:04:15Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "u53qJrXZ2gdZyS3jSs6cZlO30mQ",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLk8xU193UGw5NWtR",
+      "snippet": {
+        "publishedAt": "2025-12-03T17:04:03Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "Seeing True Reality Would (Probably) Kill You...",
+        "description": "Thank you to Storyblocks for sponsoring this video! Download unlimited stock media at one set price with Storyblocks: https://storyblocks.com/Wonder\n\nPre-order my new book, 'The Terrible Paradox of Self-Awareness,' now (out March, 2026): https://www.amazon.com/gp/product/B0FCDCCNJR?&_encoding=UTF8&tag=andrewsmcmeelpublishing-20\nOther retailers: https://publishing.andrewsmcmeel.com/book/the-terrible-paradox-of-self-awareness/\n–––––––––––––––––––––––––––––––––––\nFrom Perennialism to his theory of consciousness, the philosophical work of Aldous Huxley is an often-overlooked area of his writing. In this video, we explore it. Is our understanding of consciousness sort of backwards, duped by consciousness itself? According to Huxley, it is.\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to the Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nCongruentcrib\nDiana Yun\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nFootloose Labs\nAlan Stein\nJustin Redenbaugh\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/O1S_wPl95kQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/O1S_wPl95kQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/O1S_wPl95kQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/O1S_wPl95kQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/O1S_wPl95kQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 2,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "O1S_wPl95kQ"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "O1S_wPl95kQ",
+        "videoPublishedAt": "2025-12-03T17:04:03Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "3N5rDXJaE2KZdIxCNwofvNSbK00",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLmd4Z2x0czBTdzVJ",
+      "snippet": {
+        "publishedAt": "2025-11-19T17:04:04Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "This Simple Tool Will Improve Your Critical Thinking",
+        "description": "Go to this link https://boot.dev/?promo=WONDER and use my code WONDER to get 25% off your first payment for boot.dev. Thank you to boot.dev for sponsoring this video.\n\nIn this video, we follow a short story of a couple debating what seems to be an inexplicable event. When the two disagree over what occurred, they work through various strategies of debate and understanding, attempting to cut through the uncertainty and find the truth. One set of strategies–philosophical razors—seems to clearly be the sharpest.  \n\nCheck out Pursuit of Wonder books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C?ref=ap_rdr&store_ref=ap_rdr&isDramIntegrated=true&shoppingPortalEnabled=true\n(Also available to more international locations here: https://pursuitofwonder.com/store)\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to our Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nAlan Stein\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gxglts0Sw5I/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gxglts0Sw5I/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gxglts0Sw5I/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gxglts0Sw5I/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gxglts0Sw5I/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 3,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "gxglts0Sw5I"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "gxglts0Sw5I",
+        "videoPublishedAt": "2025-11-19T17:04:04Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "gY4j5xbVuXOySZxocsiM3Fdllzk",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLmJIVWNUX0xBcnRJ",
+      "snippet": {
+        "publishedAt": "2025-11-05T17:04:18Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "One of the Most Unsettling Facts About Consciousness That Science Can't Solve",
+        "description": "Go to https://incogni.com/pursuitofwonder to get an exclusive 60% off Incogni's annual plan. Thank you to Incogni for sponsoring this video. \n\nIn this short fiction story, we explore a young woman's life-long journey toward understanding emotions. Born without the ability to properly process and thus experience emotions, she is compelled to ask and answer questions like: Can emotions be fully understood through information alone? Can they be broken down into their parts and still contain their feelings? Can we ever objectively know what subjective experiences are really like?\n\nPre-order my new book, 'The Terrible Paradox of Self-Awareness,\" here: https://www.amazon.com/Terrible-Paradox-Self-Awareness-Awareness-Beginning/dp/B0FCDCCNJR/ref=tmm_pap_swatch_0\n\nCheck out Pursuit of Wonder books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C?ref=ap_rdr&store_ref=ap_rdr&isDramIntegrated=true&shoppingPortalEnabled=true\n(Also available to more international locations here: https://pursuitofwonder.com/store)\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to our Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nAlan Stein\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/bHUcT_LArtI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/bHUcT_LArtI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/bHUcT_LArtI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/bHUcT_LArtI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/bHUcT_LArtI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 4,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "bHUcT_LArtI"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "bHUcT_LArtI",
+        "videoPublishedAt": "2025-11-05T17:04:18Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "fWL4-rEj3kM_t088Q4wnAoBzkjg",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLjJtWV9ZVVVkUkJr",
+      "snippet": {
+        "publishedAt": "2025-10-21T16:04:12Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "The Existential Elk Theory - The Darkest Philosophical Essay Ever Written",
+        "description": "Get free shipping and 15% off your first order of ZBiotics using my link: https://zbiotics.com/pursuitofwonder15?utm_campaign=dwc_718&utm_medium=dwd_13239&utm_source=youtube&utm_content=dwp_20276 Thank you ZBiotics for sponsoring this video.\n\nPre-order my new book, 'The Terrible Paradox of Self-Awareness,' now (out March, 2026): https://www.amazon.com/gp/product/B0FCDCCNJR?&_encoding=UTF8&tag=andrewsmcmeelpublishing-20\nOther retailers: https://publishing.andrewsmcmeel.com/book/the-terrible-paradox-of-self-awareness/\n–––––––––––––––––––––––––––––––––––\nIn this video, we explore the life and philosophy of Peter Wessel Zapffe—one of the most the pessimistic philosophers in history. Zapffe's work brings our consciousness into question. Is it a good or bad thing to be as aware of existence as we are? What are the consequences? What must we endure?\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to the Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nCongruentcrib\nDiana Yun\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nFootloose Labs\nAlan Stein\nJustin Redenbaugh\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2mY_YUUdRBk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2mY_YUUdRBk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2mY_YUUdRBk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2mY_YUUdRBk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2mY_YUUdRBk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 5,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "2mY_YUUdRBk"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "2mY_YUUdRBk",
+        "videoPublishedAt": "2025-10-21T16:04:12Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "Nskez1dlk684HhrJr9PMVc5EZSs",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLml2ZndfVGNzSGJ3",
+      "snippet": {
+        "publishedAt": "2025-10-08T16:04:55Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "Game Theory: A Simple Strategy That Will Change Your Life Forever",
+        "description": "Go to https://boot.dev/?promo=WONDER and use my code WONDER to get 25% off your first payment for boot.dev. Thank you to boot.dev for sponsoring this video.\n\nIn this video, we look into the fascinating field of applied mathematics known as game theory. Using various models and simulations, most game theory experts were caught  completely off guard by something universal that game theory reveals: a specific strategy in life that wins most of the time—that's profoundly simple.\n\nCheck out Pursuit of Wonder books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C?ref=ap_rdr&store_ref=ap_rdr&isDramIntegrated=true&shoppingPortalEnabled=true\n(Also available to more international locations here: https://pursuitofwonder.com/store)\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to our Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nAlan Stein\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ivfw_TcsHbw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ivfw_TcsHbw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ivfw_TcsHbw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ivfw_TcsHbw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ivfw_TcsHbw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 6,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ivfw_TcsHbw"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "ivfw_TcsHbw",
+        "videoPublishedAt": "2025-10-08T16:04:55Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "gOyP2cfHqlt5Ofsyc3gtgfTX38g",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLjFsMm93U2hHRDU4",
+      "snippet": {
+        "publishedAt": "2025-09-24T16:04:31Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "This website can predict what you’re going to do next...",
+        "description": "Go to https://incogni.com/pursuitofwonder to get an exclusive 60% off Incogni's annual plan. Thank you to Incogni for sponsoring this video. \n\nIn this video, we visit the Library of Babel—a literary and digital expression of infinity. As both a short story, thought experiment, and real-world website, this Library blurs the lines between creation and discovery, possibility and inevitability. Who are we, and what will we find about ourselves in this library? \n\nCheck out Pursuit of Wonder books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C?ref=ap_rdr&store_ref=ap_rdr&isDramIntegrated=true&shoppingPortalEnabled=true\n(Also available to more international locations here: https://pursuitofwonder.com/store)\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to our Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nAlan Stein\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/1l2owShGD58/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/1l2owShGD58/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/1l2owShGD58/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/1l2owShGD58/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/1l2owShGD58/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 7,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "1l2owShGD58"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "1l2owShGD58",
+        "videoPublishedAt": "2025-09-24T16:04:31Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "ckLnCGEhPJIj1BoLyWTS47qgt2c",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLnpUT2NjbGwyWEdN",
+      "snippet": {
+        "publishedAt": "2025-09-09T16:04:26Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "The Savers Paradox: A Common Mindset That Can Ruin Your Life",
+        "description": "Get free shipping and 15% off your first order of ZBiotics using my link: https://zbiotics.com/pursuitofwonder15?utm_campaign=dwc_718&utm_medium=dwd_13239&utm_source=youtube&utm_content=dwp_20275 Thank you to ZBiotics for sponsoring this video.\n\nIn this short story, we follow the life of a young man named Greg as he forms his money habits around his conception of the future. Scarcity, fear, and unfounded hope turn Greg's life into one he can never prepare enough for—and ultimately, is never prepared for.  \n\nGet my books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to the Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nCongruentcrib\nDiana Yun\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nFootloose Labs\nAlan Stein\nJustin Redenbaugh\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/zTOccll2XGM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/zTOccll2XGM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/zTOccll2XGM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/zTOccll2XGM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/zTOccll2XGM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 8,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "zTOccll2XGM"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "zTOccll2XGM",
+        "videoPublishedAt": "2025-09-09T16:04:26Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "7E5GXW2wLJGNPX3OY0oLwn27aX8",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLldqWXFONGtHWFFB",
+      "snippet": {
+        "publishedAt": "2025-08-26T16:03:50Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "The Black Swan Theory - The Random Moments That Change Everything",
+        "description": "Go to https://incogni.com/pursuitofwonder to get an exclusive 60% off Incogni's annual plan. Thank you to Incogni for sponsoring this video. \n\nIn this video, we explore the unsettling nature of randomness, our inability to ever really grapple with reality and predict major events, and how a simple species of swans changed history forever.\n\nCheck out Pursuit of Wonder books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C?ref=ap_rdr&store_ref=ap_rdr&isDramIntegrated=true&shoppingPortalEnabled=true\n(Also available to more international locations here: https://pursuitofwonder.com/store)\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to our Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nAlan Stein\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WjYqN4kGXQA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WjYqN4kGXQA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WjYqN4kGXQA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WjYqN4kGXQA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WjYqN4kGXQA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 9,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "WjYqN4kGXQA"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "WjYqN4kGXQA",
+        "videoPublishedAt": "2025-08-26T16:03:50Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "MHmv98aB05u2l2UebsBziP1YHgs",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLjlONHAwMmZaSE84",
+      "snippet": {
+        "publishedAt": "2025-08-12T16:03:53Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "The More Boring You Are, the More Impressive You’ll Become - The Paradox of Boredom",
+        "description": "Create a free professional website in minutes with @Odoo using my link: https://www.odoo.com/r/NaB. Thank you to Odoo for sponsoring this video. \n\nIn this video, we explore an inverted approach to success—precisionism. How can doing the opposite of what we've been told and assumed about success and happiness contribute to better achieving these things? How can we subtract from our life—instead of adding to it—to be more precise in obtaining what we truly value? \n\nGet my books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to the Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nCongruentcrib\nDiana Yun\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nFootloose Labs\nAlan Stein\nJustin Redenbaugh\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9N4p02fZHO8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9N4p02fZHO8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9N4p02fZHO8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9N4p02fZHO8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9N4p02fZHO8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 10,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "9N4p02fZHO8"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "9N4p02fZHO8",
+        "videoPublishedAt": "2025-08-12T16:03:53Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "yj6xS4bjQJdSyoAVzO3OC7gyh4Q",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLjJsQWpRWnA3b3U0",
+      "snippet": {
+        "publishedAt": "2025-07-30T16:04:03Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "The Japanese Philosopher Who Solved Overthinking | Miyamoto Musashi",
+        "description": "Get a free 7-day trial of Imprint and 20% off an annual membership using this link: https://imprintapp.com/wonder or scan the QR code. Thank you to Imprint for sponsoring this video.\n\nIn this video, we explore the remarkable life and philosophy of the legendary Japanese swordsman Miyamoto Musashi. His philosophical lessons around focus apply not only to success in battle but to success in living well. \n\nCheck out Pursuit of Wonder books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C?ref=ap_rdr&store_ref=ap_rdr&isDramIntegrated=true&shoppingPortalEnabled=true\n(Also available to more international locations here: https://pursuitofwonder.com/store)\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to the Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nDiana Yun\nLong Hoang\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nAlan Stein\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2lAjQZp7ou4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2lAjQZp7ou4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2lAjQZp7ou4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2lAjQZp7ou4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2lAjQZp7ou4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 11,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "2lAjQZp7ou4"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "2lAjQZp7ou4",
+        "videoPublishedAt": "2025-07-30T16:04:03Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "waZLlqkRqw4oBXKrChdaz93Row4",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLm9HS1J2NnNoYXJZ",
+      "snippet": {
+        "publishedAt": "2025-07-16T16:03:42Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "If You Don't Understand This, You Don't Understand People",
+        "description": "Create a free professional website in minutes with @Odoo using my link: https://www.odoo.com/r/jVTx. Thank you to Odoo for sponsoring this video. \n\nIn this video, we explore what it means to be \"reasonable.\" What are we at risk of when we misconstrue the nature of reasonability? How do we find the sweet spot of mutual respect that we are all really after?\n\nGet Pursuit of Wonder books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to the Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nCongruentcrib\nDiana Yun\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nFootloose Labs\nAlan Stein\nJustin Redenbaugh\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/oGKRv6sharY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/oGKRv6sharY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/oGKRv6sharY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/oGKRv6sharY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/oGKRv6sharY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 12,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "oGKRv6sharY"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "oGKRv6sharY",
+        "videoPublishedAt": "2025-07-16T16:03:42Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "fMdyseS6LPz72vDw2AryjfN4ZeU",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLi0xRlUwNEhjOHFn",
+      "snippet": {
+        "publishedAt": "2025-07-01T16:03:57Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "This kind of brain wasn’t made for this world...",
+        "description": "Get 25% off Paired Premium. Start your 7-day free trial by clicking the link here: https://www.paired.com/pursuit25\n\nIn this short story, after making first contact with an alien species, humanity is given a single task: identify the most successful person on the planet. What begins as a simple objective soon reveals to be something far more difficult.\n\nGet my books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to the Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nCongruentcrib\nDiana Yun\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nFootloose Labs\nAlan Stein\nJustin Redenbaugh\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-1FU04Hc8qg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-1FU04Hc8qg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-1FU04Hc8qg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-1FU04Hc8qg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-1FU04Hc8qg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 13,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "-1FU04Hc8qg"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "-1FU04Hc8qg",
+        "videoPublishedAt": "2025-07-01T16:03:57Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "iTA8Oz80qy30hYdWd2sb68u26Lk",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLkJ6ZGQ1d3ZITGZ3",
+      "snippet": {
+        "publishedAt": "2025-06-17T16:03:18Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "Humanity Is Taking a Huge Risk Right Now…",
+        "description": "Create a free professional website in minutes with @Odoo using my link: https://www.odoo.com/r/zFR. Thank you to Odoo for sponsoring this video. \n\nIn this video, we reflect on the precarious position humanity is in right now. Why do things feel so weird—like they are falling apart, always on the edge of chaos? What can we do as collectives and individuals to better deal with this feeling—and better prevent catastrophe from becoming reality? Are things really as bad and fatalistic as they might seem, or are we right where we might hope to be, soon to create and discover new and better destinies? \n\nGet Pursuit of Wonder books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to the Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nCongruentcrib\nDiana Yun\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nFootloose Labs\nAlan Stein\nJustin Redenbaugh\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Bzdd5wvHLfw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Bzdd5wvHLfw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Bzdd5wvHLfw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Bzdd5wvHLfw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Bzdd5wvHLfw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 14,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Bzdd5wvHLfw"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "Bzdd5wvHLfw",
+        "videoPublishedAt": "2025-06-17T16:03:18Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "aUqISyTY03EaD5lC2WoC9o0B098",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLmw0Q0RUSDVkWEJZ",
+      "snippet": {
+        "publishedAt": "2025-06-03T16:03:29Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "What AI Teaches Us About Game Theory (It's Unsettling)",
+        "description": "Go to https://ground.news/pursuit to learn about the most important world events with clarity and context, and save 40% on their unlimited access Vantage plan. \n\nIn this video, we explore one of the most unsettling thought experiments in history: Roko's basilisk. What does this thought experiment reveal about humanity—about what we fear and why we create things to experience fear? \n\nGet my books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to the Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nCongruentcrib\nDiana Yun\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nFootloose Labs\nAlan Stein\nJustin Redenbaugh\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/l4CDTH5dXBY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/l4CDTH5dXBY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/l4CDTH5dXBY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/l4CDTH5dXBY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/l4CDTH5dXBY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 15,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "l4CDTH5dXBY"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "l4CDTH5dXBY",
+        "videoPublishedAt": "2025-06-03T16:03:29Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "CD6GCUSMHyWlo72hgcqg4hfuOhg",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLlZIclhqeDRPaThz",
+      "snippet": {
+        "publishedAt": "2025-05-20T16:03:12Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "If You Haven’t Succeeded by 30, It’s Probably Over",
+        "description": "Try Opera browser FOR FREE here: https://opr.as/05-Opera-browser-pursuitofwonder Thank you to Opera for sponsoring this video.\n\nIn this video, we explore the profound stories of four important figures in history—individuals who the world almost never knew. Their lives show how self-doubt and rejection can silence potential, both in the world and in ourselves. They lead us to question: What might we be holding back?\n\nGet my books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to the Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nDiana Yun\nLong Hoang\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nAlan Stein\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/VHrXjx4Oi8s/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/VHrXjx4Oi8s/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/VHrXjx4Oi8s/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/VHrXjx4Oi8s/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/VHrXjx4Oi8s/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 16,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "VHrXjx4Oi8s"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "VHrXjx4Oi8s",
+        "videoPublishedAt": "2025-05-20T16:03:12Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "LsI7jLw6N9XVzXzVvLK4xFi774Y",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLjJRc3JRYXZ3LUpj",
+      "snippet": {
+        "publishedAt": "2025-05-06T16:03:12Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "Most People Have Quietly Given Up, and No One's Noticed | Aldous Huxley",
+        "description": "Get my book 'The Art of Living a Meaningless Existence' here: https://www.amazon.com/dp/B0B6XPPNJY\n\nMore of my books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C?ref=ap_rdr&isDramIntegrated=true&shoppingPortalEnabled=true&ccs_id=4b51190c-edde-4972-8838-180a7bbcc59b\n\nIn this video, we explore the profound work and eerie predictions of the author Aldous Huxley. Has the world unfolded in a direction that Huxley warned about nearly one hundred years ago? Have we surrendered to technology and pleasure? What does the state of the world suggest about our psychology? And how can we know and maintain what we truly desire in life?\n\nFree Pursuit of Wonder newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to the Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nLong Hoang\nJoseph Geipel\nMartin Cordsmeier\nCongruentcrib\nDiana Yun\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nFootloose Labs\nAlan Stein\nJustin Redenbaugh\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2QsrQavw-Jc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2QsrQavw-Jc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2QsrQavw-Jc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2QsrQavw-Jc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2QsrQavw-Jc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 17,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "2QsrQavw-Jc"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "2QsrQavw-Jc",
+        "videoPublishedAt": "2025-05-06T16:03:12Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "gbXRGtYj3xiHG2_VSGceOgaT090",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLmdBY3BieHpBYjlB",
+      "snippet": {
+        "publishedAt": "2025-04-22T16:03:13Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "The Awareness Paradox - How Aware Are You of Yourself?",
+        "description": "Try Opera browser FOR FREE here: https://opr.as/04-Opera-browser-pursuitofwonder Thank you to Opera for sponsoring this video.\n\nIn this short fiction story, we explore the life of a young woman who finds herself diagnosed with an unusual condition in early adulthood. In order to understand and treat her condition, she must recollect and understand how she may have contracted it in the first place. \n\nGet my books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to the Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nDiana Yun\nLong Hoang\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nAlan Stein\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gAcpbxzAb9A/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gAcpbxzAb9A/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gAcpbxzAb9A/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gAcpbxzAb9A/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gAcpbxzAb9A/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 18,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "gAcpbxzAb9A"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "gAcpbxzAb9A",
+        "videoPublishedAt": "2025-04-22T16:03:13Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "xYI4RLYJaUnixTyCK9nNRuXjEz4",
+      "id": "VVUtdEx5QWFQYlJaaVlyT0p4QUdCN2RRLl9oQlo0UDF6cGFV",
+      "snippet": {
+        "publishedAt": "2025-04-08T16:03:54Z",
+        "channelId": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+        "title": "The Terrible Paradox of Being a Creative Person - Hunter S. Thompson",
+        "description": "Get a free 7-day trial of Imprint and 20% off an annual membership using this link: https://imprintapp.com/wonder or scan the QR code. Thank you to Imprint for sponsoring this video.\n\nIn this video, we explore the turbulent life and career of Hunter S. Thompson, uncovering the philosophical and creative wisdom pumping through his veins and humming through his nervous system.\n\nCheck out Pursuit of Wonder books here: https://www.amazon.com/stores/Robert-Pantano/author/B08DCRJ85C?ref=ap_rdr&store_ref=ap_rdr&isDramIntegrated=true&shoppingPortalEnabled=true\n(Also available to more international locations here: https://pursuitofwonder.com/store)\n\nFree Pursuit of Wonder Newsletter: https://pursuitofwonder.ck.page/newsletter\nInstagram: https://www.instagram.com/pursuitofwonder\nFacebook: https://www.facebook.com/PursuitOfWonder\n\nIf you are interested in further supporting the channel, \nyou can contribute to the Patreon here: https://www.patreon.com/pursuitofwonder\nSpecial thank you to our very generous Patreon supporters: \nDiana Yun\nLong Hoang\nAxel Alcazar\nDavid Piadozo\nJacquelineLS\nZake Jajac\nAlan Stein\nChristian Villanueva\nGeorge Leontowicz",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_hBZ4P1zpaU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_hBZ4P1zpaU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_hBZ4P1zpaU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_hBZ4P1zpaU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_hBZ4P1zpaU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pursuit of Wonder",
+        "playlistId": "UU-tLyAaPbRZiYrOJxAGB7dQ",
+        "position": 19,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "_hBZ4P1zpaU"
+        },
+        "videoOwnerChannelTitle": "Pursuit of Wonder",
+        "videoOwnerChannelId": "UC-tLyAaPbRZiYrOJxAGB7dQ"
+      },
+      "contentDetails": {
+        "videoId": "_hBZ4P1zpaU",
+        "videoPublishedAt": "2025-04-08T16:03:54Z"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 307,
+    "resultsPerPage": 20
+  }
+}

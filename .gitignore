@@ -1,0 +1,77 @@
+# compiled output
+/dist
+/node_modules
+/build
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS
+.DS_Store
+
+# Tests
+/coverage
+/.nyc_output
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# dotenv environment variable files
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# yt-dlp cookies (sensitive - contain session tokens)
+cookies.txt
+.cookies-temp.txt
+*_cookies.txt
+
+# temp directory
+.temp
+.tmp
+tmpclaude-*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Local research files, screenshots, and notes
+.claudeignore
+.local/
+CLAUDE.md
+cost_analysis.txt
+
+#tests 
+test\script-rewriter-results-5.json
+test\script-rewriter-results-10.json
+test\script-rewriter-results-20.json
+test\script-rewriter-results.html
+test\script-rewriter-test.ts
+test\transcript-debug.ts
+test\transcript-xml-debug.ts

@@ -1,0 +1,152 @@
+{
+  "runDate": "2026-01-28T11:34:09.026Z",
+  "totalTests": 4,
+  "successful": 4,
+  "failed": 0,
+  "results": [
+    {
+      "testCaseId": "test-case-1",
+      "testCaseName": "Electric Hammer Challenge",
+      "inputScript": "This hammer tests if you're brave but it's secretly dangerous! In this challenge, all you have to do is hold on to this hammer for 5 seconds to win a prize! But although it seems like an easy task, people freak out when they touch it. Because the hammer secretly sends a huge wave of safe electricity through your body, paralyzing you for about 2 seconds!…",
+      "referenceChannelUrl": "https://youtube.com/@fitfixx",
+      "referenceChannelName": "FitFixx",
+      "rewrittenScript": "This may look like your average, run-of-the-mill hammer. But don't be fooled by its innocent appearance. This bad boy has a wicked twist! It's more than just a bravery test... it's a test of sheer nerve! The challenge is simple enough. Hold this hammer... just for 5 seconds... and you're a champ walking away with a cool prize. But you see, although this may look simple, there's a twist. As soon as you grab hold of this deceivingly harmless tool, it sends an almighty surge of safe electricity—zap!—right through your body, freezing you up for a startling 2 seconds. So, what do you think? Could you handle the jolt?",
+      "styleChanges": {
+        "tone": [
+          "Changed the tone from straightforward to humorous and engaging by adding more colorful descriptions and exaggerations, because the reference channel uses humor and exaggeration to engage viewers"
+        ],
+        "structure": [
+          "Changed the script structure to start with an intriguing hook, followed by a detailed build-up of the challenge, and ends with an open-ended question to engage viewers, because the reference channel typically follows this structure"
+        ],
+        "pacing": [
+          "Increased the pacing of the script and included strategic pauses for emphasis, because the reference channel uses shifts in pacing to maintain viewer engagement and create suspense"
+        ]
+      },
+      "reference": {
+        "channel": {
+          "name": "FitFix ",
+          "description": "I talk about fitness, sports and people! \n\nFor question and inquiries contact  fitfixxtt@yahoo.com\n\n\n",
+          "subscriberCount": null,
+          "videoCount": null
+        },
+        "samplesAnalyzed": {
+          "totalVideosFound": 20,
+          "videosUsedForStyle": 5,
+          "transcriptsFetched": 5,
+          "transcriptsFailed": 0
+        }
+      },
+      "error": null,
+      "timestamp": "2026-01-28T11:32:09.634Z",
+      "issues": []
+    },
+    {
+      "testCaseId": "test-case-2",
+      "testCaseName": "Wedding Rooftop Story",
+      "inputScript": "These girls saw a wedding taking place on the roof of a hotel right next to them. So they wrote congratulations on a huge sign. But everyone at the wedding saw it and started to scream and wave at them. With the groom even telling them his phone number only using his fingers. They wrote it down and texted him, and he instantly invited them to the wedding. So they put on their dresses and went to congratulate the couple! And they became best friends!",
+      "referenceChannelUrl": "https://youtube.com/@swoledogee",
+      "referenceChannelName": "Swole Doge",
+      "rewrittenScript": "What if I told you these gals stumbled upon a wedding ceremony unfolding on a hotel rooftop nearby? They got a wild idea: a massive sign stating 'congratulations'. But just when they thought they'd have a silent celebration from afar, the wedding crowd spotted their sign! People were losing it, screaming, waving, and the groom? He flashed his phone number with his fingers - yes, only his fingers! The girls, quick on their feet, jotted it down, shot him a text, and boom - an instant invite to the party! So they slipped into their party frocks, and crashed the wedding. And guess what? The couple and the girls hit it off instantly and became the best of buddies!",
+      "styleChanges": {
+        "tone": [
+          "Adapted the tone to be more casual, energetic, conversational, suspenseful, and humorous, to match the reference channel's style. Used phrases like 'What if I told you', 'But just when they thought', and 'boom' to create suspense and humor as seen in the reference channel."
+        ],
+        "structure": [
+          "Modified the structure to start with a hook ('What if I told you...'), followed by a build-up of the event using suspenseful and humorous vocabulary, and ending with a payoff that explains the unexpected outcome ('The couple and the girls hit it off instantly and became the best of buddies!'). This aligns with the structure used by the reference channel."
+        ],
+        "pacing": [
+          "Changed the pacing to be faster, with rapid delivery of information ('boom') and quick cuts ('and crashed the wedding') to maintain viewer engagement and excitement. Also varied the rhythm with pauses for suspense ('People were losing it...') and faster segments for climactic moments ('slipped into their party frocks'). This is in line with the pace of the reference channel."
+        ]
+      },
+      "reference": {
+        "channel": {
+          "name": "SwoleDoge",
+          "description": "I make Youtube Shorts about fitness, sports, and people!\n\nFor Business Inquires Or Video Removal Requests, Please Contact - swoleedoge@gmail.com\n\n",
+          "subscriberCount": null,
+          "videoCount": null
+        },
+        "samplesAnalyzed": {
+          "totalVideosFound": 19,
+          "videosUsedForStyle": 5,
+          "transcriptsFetched": 5,
+          "transcriptsFailed": 0
+        }
+      },
+      "error": null,
+      "timestamp": "2026-01-28T11:32:48.119Z",
+      "issues": []
+    },
+    {
+      "testCaseId": "test-case-3",
+      "testCaseName": "Electric Hammer (Short Version)",
+      "inputScript": "This hammer looks harmless, but it's actually a test of bravery. All you have to do is hold it for 5 seconds to win a prize. It sounds easy, but the second you grab it, a powerful electric wave runs through your body, shocking you for about 2 seconds. But would you try this?",
+      "referenceChannelUrl": "https://youtube.com/@fitblips",
+      "referenceChannelName": "FitBlips",
+      "rewrittenScript": "Ever glance at a hammer and think, 'Harmless, right?' But when you get a hold of this one, you'll notice it's secretly dangerous. It tests if you're brave enough to keep a grip on it for a mere 5 seconds to earn a reward. Sounds like a cakewalk, right? But although it may seem simple, the moment you touch it, an intense electric pulse surges through you, jolting you for a whole 2 seconds. So, dare to give this a try?",
+      "styleChanges": {
+        "tone": [
+          "Adapted the tone from simple to a blend of casual, suspenseful and energetic, because that's the tone of the reference channel."
+        ],
+        "structure": [
+          "Added a hook at the beginning and a build-up to the electric shock reveal, because the reference channel often introduces a topic with a suspenseful situation."
+        ],
+        "pacing": [
+          "Increased the pacing by making the sentences shorter and more direct, because the reference channel's content is fast-paced and focuses on keeping the audience engaged."
+        ]
+      },
+      "reference": {
+        "channel": {
+          "name": "FitBlips",
+          "description": "I make short form content about fitness, sports, and people! \n\n\nFor business inquiries/video inquiries please contact me at: businessmonkey248@gmail.com\n\n",
+          "subscriberCount": null,
+          "videoCount": null
+        },
+        "samplesAnalyzed": {
+          "totalVideosFound": 20,
+          "videosUsedForStyle": 5,
+          "transcriptsFetched": 5,
+          "transcriptsFailed": 0
+        }
+      },
+      "error": null,
+      "timestamp": "2026-01-28T11:33:21.436Z",
+      "issues": []
+    },
+    {
+      "testCaseId": "test-case-4",
+      "testCaseName": "German Beer Boot Challenge",
+      "inputScript": "In Germany they have a strange tradition thats secretly dangerous! When this woman went to a bar, they forced her to take off her shoe in exchange for one huge glass of beer. But the catch is that if she can't finish this entire drink in under 5 minutes, they keep her shoe forever. And if she beat the clock, not only would she get her shoe back, but she wouldn't have to pay! but the reason this challenge is so dangerous is because this boot holds over 100 ounces of fluid. And by the end, most people can't stand up!",
+      "referenceChannelUrl": "https://youtube.com/@luckystoriess",
+      "referenceChannelName": "Lucky Stories",
+      "rewrittenScript": "What would happen if you walked into a German bar and were handed a huge glass of beer in exchange for your shoe? An intriguing yet strangely dangerous tradition. Many people believe it's a simple trade-off until they realize the gravity of the challenge. You see, the rules are insanely simple: finish the drink in under 5 minutes and you get your shoe back without paying a dime. But this guy didn't believe it was that easy. Have you ever wondered why? Because the moment you reach the bottom of this boot-shaped glass, you've gulped down over 100 ounces of beer. It's actually a test of endurance, as most participants can barely stand up by the end! This thing became such a huge problem that it's now considered a secret hazard.",
+      "styleChanges": {
+        "tone": [
+          "Changed from a factual tone to a more dramatic and conversational tone, because the reference channel uses such a tone to create intrigue and engage viewers"
+        ],
+        "structure": [
+          "Changed the structure to start with an intriguing question, followed by a detailed description of the event and then revealing the surprising result, because this is the common structure observed in the reference channel"
+        ],
+        "pacing": [
+          "Added suspense and increased the pacing of the script towards the end to heighten the surprise, because the reference channel usually builds up suspense and then delivers the payoff at a faster pace"
+        ]
+      },
+      "reference": {
+        "channel": {
+          "name": "Lucky Stories",
+          "description": "Hey\n",
+          "subscriberCount": null,
+          "videoCount": null
+        },
+        "samplesAnalyzed": {
+          "totalVideosFound": 20,
+          "videosUsedForStyle": 5,
+          "transcriptsFetched": 5,
+          "transcriptsFailed": 0
+        }
+      },
+      "error": null,
+      "timestamp": "2026-01-28T11:33:44.856Z",
+      "issues": []
+    }
+  ]
+}
